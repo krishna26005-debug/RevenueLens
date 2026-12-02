@@ -37,8 +37,8 @@ from the real dataset, so CI never needs to download the 45 MB workbook or retra
 ## CI
 
 `.github/workflows/ci.yml` runs pytest, boots the app headless and checks `/_stcore/health`, then builds the
-Docker image and checks the container's health endpoint. **Status: configured and its steps were run locally;
-it has not yet run on GitHub** because the repository has not been pushed.
+Docker image and checks the container's health endpoint. **Status: passed on GitHub Actions** on the first push
+([run](https://github.com/krishna26005-debug/RevenueLens/actions/runs/46950822997)).
 
 ## Not covered
 

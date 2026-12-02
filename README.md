@@ -150,8 +150,8 @@ instructions are in [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md#connecting-a-real-e-
 ## Testing
 
 79 pytest tests (data prep, SQL, model leakage guards, simulator, live ingestion, artifacts, every app page) —
-all passing. Synthetic fixtures are used for unit tests and labelled as such. CI workflow is configured
-(tests + headless app boot + Docker health check) but has **not yet run on GitHub**.
+all passing. Synthetic fixtures are used for unit tests and labelled as such. The GitHub Actions workflow
+(tests + headless app boot + Docker health check) **passed on GitHub** ([run](https://github.com/krishna26005-debug/RevenueLens/actions/runs/46950822997)).
 See [docs/TESTING.md](docs/TESTING.md) and [reports/VERIFICATION_REPORT.md](reports/VERIFICATION_REPORT.md).
 
 ## Run it locally (Windows PowerShell)

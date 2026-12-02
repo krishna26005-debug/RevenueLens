@@ -62,7 +62,7 @@ re-render 0.05–0.28 s. Process RSS after rendering every page: 332 MB.
 
 ## 8. Not verified / remaining
 
-- **GitHub Actions has not run on GitHub** (repository not pushed; `gh` not installed, no GitHub auth).
+- GitHub Actions CI **passed** on the first push to GitHub (https://github.com/krishna26005-debug/RevenueLens/actions/runs/46950822997).
 - **No public deployment** — requires the owner's GitHub + Streamlit Community Cloud login. Steps in
   `docs/DEPLOYMENT.md`.
 - Mobile layout and non-Chromium browsers not checked.
