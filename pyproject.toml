@@ -1,0 +1,13 @@
+[project]
+name = "revenuelens"
+version = "1.0.0"
+description = "Customer retention and revenue decision platform (portfolio project)"
+requires-python = ">=3.10"
+license = { text = "MIT (code); dataset CC BY 4.0 (UCI Online Retail II)" }
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "app"]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = ["integration: requires the full pipeline outputs (warehouse built from the real dataset)"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore:Could not infer format:UserWarning"]

@@ -1,0 +1,185 @@
+{
+  "permutation_importance": [
+    {
+      "feature": "active_months_total",
+      "importance_mean": 0.015238868790572258,
+      "importance_std": 0.0012776467239948043
+    },
+    {
+      "feature": "orders_90d",
+      "importance_mean": 0.013962702113703807,
+      "importance_std": 0.0008040415872319419
+    },
+    {
+      "feature": "orders_prev_90d",
+      "importance_mean": 0.008816968023208327,
+      "importance_std": 0.001094213296229501
+    },
+    {
+      "feature": "tenure_days",
+      "importance_mean": 0.0030453238599611244,
+      "importance_std": 0.0005398314437973378
+    },
+    {
+      "feature": "orders_total",
+      "importance_mean": 0.0027131371429964133,
+      "importance_std": 0.0005155182271366109
+    },
+    {
+      "feature": "orders_365d",
+      "importance_mean": 0.002464217970799809,
+      "importance_std": 0.0004585267869225459
+    },
+    {
+      "feature": "gross_90d",
+      "importance_mean": 0.002220460730885576,
+      "importance_std": 0.00023071595853769425
+    },
+    {
+      "feature": "orders_90d_change",
+      "importance_mean": 0.0019075221367511608,
+      "importance_std": 0.00037517042861027707
+    },
+    {
+      "feature": "days_between_last_two",
+      "importance_mean": 0.0018276395744661223,
+      "importance_std": 0.0002423504940234337
+    },
+    {
+      "feature": "gross_365d",
+      "importance_mean": 0.0016989837242135097,
+      "importance_std": 0.000577836216794249
+    },
+    {
+      "feature": "gross_total",
+      "importance_mean": 0.001355856863695326,
+      "importance_std": 0.0006655209824309047
+    },
+    {
+      "feature": "net_total",
+      "importance_mean": 0.0005767711310950885,
+      "importance_std": 0.0004566928514890005
+    },
+    {
+      "feature": "avg_days_between_orders",
+      "importance_mean": 0.00039080558395354625,
+      "importance_std": 0.0004544043418774134
+    },
+    {
+      "feature": "orders_30d",
+      "importance_mean": 9.403833630310388e-05,
+      "importance_std": 3.8393086144892424e-05
+    },
+    {
+      "feature": "recency_days",
+      "importance_mean": 6.415802505996827e-05,
+      "importance_std": 1.432789612605771e-05
+    },
+    {
+      "feature": "is_uk",
+      "importance_mean": 1.0157386230136289e-05,
+      "importance_std": 9.552172698434356e-06
+    },
+    {
+      "feature": "return_ratio_365d",
+      "importance_mean": -1.2525562298448812e-05,
+      "importance_std": 3.681933138650308e-05
+    },
+    {
+      "feature": "avg_order_value",
+      "importance_mean": -2.2914140905916368e-05,
+      "importance_std": 0.00018670657597400194
+    },
+    {
+      "feature": "avg_products_per_order",
+      "importance_mean": -0.0005698329053386297,
+      "importance_std": 0.0004914628678527745
+    }
+  ],
+  "logistic_coefficients": [
+    {
+      "feature": "orders_90d",
+      "coefficient": -0.32193200091198143
+    },
+    {
+      "feature": "orders_prev_90d",
+      "coefficient": -0.27903091123046186
+    },
+    {
+      "feature": "active_months_total",
+      "coefficient": -0.20699482202578348
+    },
+    {
+      "feature": "orders_365d",
+      "coefficient": -0.2002921442662193
+    },
+    {
+      "feature": "gross_365d",
+      "coefficient": -0.1747595524069558
+    },
+    {
+      "feature": "tenure_days",
+      "coefficient": 0.14203593562936073
+    },
+    {
+      "feature": "gross_90d",
+      "coefficient": -0.10756186917891525
+    },
+    {
+      "feature": "orders_90d_change",
+      "coefficient": -0.09220372213447635
+    },
+    {
+      "feature": "days_between_last_two",
+      "coefficient": -0.07264586780376937
+    },
+    {
+      "feature": "avg_days_between_orders",
+      "coefficient": 0.07111479633896702
+    },
+    {
+      "feature": "avg_products_per_order",
+      "coefficient": -0.06744426520155522
+    },
+    {
+      "feature": "gross_total",
+      "coefficient": -0.028435895571806084
+    },
+    {
+      "feature": "orders_total",
+      "coefficient": -0.02400204664214545
+    },
+    {
+      "feature": "recency_days",
+      "coefficient": 0.01845102386892414
+    },
+    {
+      "feature": "avg_order_value",
+      "coefficient": -0.01821663748621801
+    },
+    {
+      "feature": "net_total",
+      "coefficient": -0.017914456199698454
+    },
+    {
+      "feature": "return_ratio_365d",
+      "coefficient": -0.005726219874872344
+    },
+    {
+      "feature": "orders_30d",
+      "coefficient": -0.00475217611980151
+    },
+    {
+      "feature": "missingindicator_avg_days_between_orders",
+      "coefficient": 0.00275989669811875
+    },
+    {
+      "feature": "missingindicator_days_between_last_two",
+      "coefficient": 0.00275989669811875
+    },
+    {
+      "feature": "is_uk",
+      "coefficient": 0.00077994042725623
+    }
+  ]
+}

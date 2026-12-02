@@ -1,0 +1,96 @@
+{
+  "machine": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.9",
+    "cpu_count": 16
+  },
+  "sizes_bytes": {
+    "app_tables": 2459635,
+    "artifacts": 815965,
+    "replay_feed": 169966
+  },
+  "load_app_tables_ms": 77.8,
+  "rss_after_load_mb": 123.7,
+  "rss_delta_load_mb": 32.4,
+  "query_median_ms": {
+    "kpis": {
+      "all_data": 12.2,
+      "filtered": 8.4
+    },
+    "monthly_trend": {
+      "all_data": 15.4,
+      "filtered": 8.6
+    },
+    "cohort_table": {
+      "all_data": 14.6,
+      "filtered": 7.2
+    },
+    "rfm_segments": {
+      "all_data": 4.8,
+      "filtered": 3.7
+    },
+    "revenue_by_country": {
+      "all_data": 12.5,
+      "filtered": 5.8
+    },
+    "top_products": {
+      "all_data": 12.1,
+      "filtered": 9.7
+    },
+    "product_concentration": {
+      "all_data": 17.1,
+      "filtered": 6.8
+    },
+    "one_time_vs_repeat": {
+      "all_data": 20.7,
+      "filtered": 10.9
+    },
+    "insights": {
+      "all_data": 113.3,
+      "filtered": 80.0
+    }
+  },
+  "page_render_s": {
+    "overview": {
+      "first_run": 3.44,
+      "rerun": 0.11,
+      "exception": false
+    },
+    "retention": {
+      "first_run": 0.61,
+      "rerun": 0.13,
+      "exception": false
+    },
+    "segments": {
+      "first_run": 0.5,
+      "rerun": 0.14,
+      "exception": false
+    },
+    "revenue": {
+      "first_run": 0.5,
+      "rerun": 0.13,
+      "exception": false
+    },
+    "prediction": {
+      "first_run": 3.84,
+      "rerun": 0.15,
+      "exception": false
+    },
+    "campaign": {
+      "first_run": 0.61,
+      "rerun": 0.28,
+      "exception": false
+    },
+    "live": {
+      "first_run": 0.45,
+      "rerun": 0.14,
+      "exception": false
+    },
+    "methodology": {
+      "first_run": 0.29,
+      "rerun": 0.05,
+      "exception": false
+    }
+  },
+  "rss_after_all_pages_mb": 332.4
+}

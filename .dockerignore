@@ -1,0 +1,16 @@
+.git
+.github
+.venv
+venv
+**/__pycache__
+.pytest_cache
+data/raw
+data/interim
+data/processed/warehouse.duckdb
+data/processed/transactions_clean.parquet
+docs
+tests
+scripts
+*.sqlite3
+.streamlit/secrets.toml
+.env

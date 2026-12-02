@@ -1,0 +1,107 @@
+{
+  "trained_at_utc": "2026-12-02T15:51:27+00:00",
+  "selected_model": "logistic_regression",
+  "selected_label": "Logistic regression",
+  "best_params": {
+    "logistic_regression": {
+      "C": 0.001
+    },
+    "gradient_boosting": {
+      "learning_rate": 0.03,
+      "max_leaf_nodes": 7,
+      "min_samples_leaf": 50,
+      "max_iter": 150
+    }
+  },
+  "horizon_days": 90,
+  "eligibility_lookback_days": 365,
+  "target": "inactive_90d",
+  "target_definition": "1 if the customer places no qualifying order in the 90 days starting at the cutoff",
+  "features": {
+    "recency_days": "Days from the last order to the cutoff date",
+    "tenure_days": "Days from the first observed order to the cutoff date",
+    "orders_total": "Number of orders before the cutoff",
+    "orders_30d": "Orders in the 30 days before the cutoff",
+    "orders_90d": "Orders in the 90 days before the cutoff",
+    "orders_prev_90d": "Orders 91-180 days before the cutoff",
+    "orders_365d": "Orders in the 365 days before the cutoff",
+    "orders_90d_change": "orders_90d minus orders_prev_90d (momentum)",
+    "gross_total": "Gross merchandise spend before the cutoff (GBP)",
+    "gross_90d": "Gross spend in the 90 days before the cutoff (GBP)",
+    "gross_365d": "Gross spend in the 365 days before the cutoff (GBP)",
+    "net_total": "Gross spend minus returns before the cutoff (GBP)",
+    "avg_order_value": "Average gross value per order (GBP)",
+    "avg_days_between_orders": "Average gap between orders (missing for one-order customers)",
+    "days_between_last_two": "Gap between the two most recent orders (missing for one-order customers)",
+    "avg_products_per_order": "Average distinct products per order",
+    "active_months_total": "Number of distinct calendar months with an order",
+    "return_ratio_365d": "Returned value / gross spend over the last 365 days",
+    "is_uk": "1 if the customer's main country is the United Kingdom"
+  },
+  "split": {
+    "train": [
+      "2010-03-01",
+      "2010-04-01",
+      "2010-05-01",
+      "2010-06-01",
+      "2010-07-01",
+      "2010-08-01",
+      "2010-09-01",
+      "2010-10-01",
+      "2010-11-01",
+      "2010-12-01"
+    ],
+    "validation": [
+      "2011-03-01",
+      "2011-04-01",
+      "2011-05-01",
+      "2011-06-01"
+    ],
+    "test": "2011-09-01",
+    "horizon_days": 90
+  },
+  "rows": {
+    "train": 30018,
+    "validation": 17221,
+    "test": 4324
+  },
+  "scoring_cutoff": "2011-12-10",
+  "scoring_rows": 4261,
+  "thresholds": {
+    "recency_baseline": 30.0,
+    "logistic_regression": 0.28447045009998145,
+    "gradient_boosting": 0.36928211976976055
+  },
+  "reference_values": {
+    "recency_days": 66.0,
+    "tenure_days": 192.0,
+    "orders_total": 2.0,
+    "orders_30d": 0.0,
+    "orders_90d": 1.0,
+    "orders_prev_90d": 1.0,
+    "orders_365d": 2.0,
+    "orders_90d_change": 0.0,
+    "gross_total": 636.25,
+    "gross_90d": 169.12,
+    "gross_365d": 596.14,
+    "net_total": 625.85,
+    "avg_order_value": 290.94,
+    "avg_days_between_orders": 49.0,
+    "days_between_last_two": 47.0,
+    "avg_products_per_order": 17.17,
+    "active_months_total": 2.0,
+    "return_ratio_365d": 0.0,
+    "is_uk": 1.0
+  },
+  "labels": {
+    "recency_baseline": "Recency baseline",
+    "logistic_regression": "Logistic regression",
+    "gradient_boosting": "Gradient boosting (HistGB)"
+  },
+  "versions": {
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "pandas": "2.3.3",
+    "numpy": "2.4.6"
+  }
+}

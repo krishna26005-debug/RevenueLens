@@ -1,0 +1,129 @@
+{
+  "generated_at_utc": "2026-12-02T15:49:48+00:00",
+  "source": {
+    "name": "Online Retail II",
+    "url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+    "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "doi": "10.24432/C5CG6D",
+    "workbook_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980"
+  },
+  "worksheets": {
+    "Year 2009-2010": {
+      "rows": 525461,
+      "min_date": "2009-12-01 07:45:00",
+      "max_date": "2010-12-09 20:01:00"
+    },
+    "Year 2010-2011": {
+      "rows": 541910,
+      "min_date": "2010-12-01 08:26:00",
+      "max_date": "2011-12-09 12:50:00"
+    }
+  },
+  "raw_rows_total": 1067371,
+  "overlap_rows_removed": 22523,
+  "combine_notes": [
+    "Worksheets overlap 2010-12-01 08:26 to 2010-12-09 20:01: 22,523 identical rows found in both; kept one copy."
+  ],
+  "clean_rows": 1044848,
+  "date_min": "2009-12-01 07:45:00",
+  "date_max": "2011-12-09 12:50:00",
+  "dtypes": {
+    "invoice_no": "string",
+    "stock_code": "string",
+    "description": "string",
+    "quantity": "int64",
+    "invoice_ts": "datetime64[ns]",
+    "unit_price": "float64",
+    "customer_id": "string",
+    "country": "string"
+  },
+  "missing_values": {
+    "invoice_no": 0,
+    "stock_code": 0,
+    "description": 0,
+    "quantity": 0,
+    "invoice_ts": 0,
+    "unit_price": 0,
+    "customer_id": 235287,
+    "country": 0,
+    "description_filled_placeholder": 4275
+  },
+  "unique_invoices": 53628,
+  "unique_sale_invoices": 39516,
+  "unique_cancellation_invoices": 8292,
+  "unique_customers": 5942,
+  "unique_customers_with_sale": 5852,
+  "unique_products_sold": 4895,
+  "countries": 43,
+  "line_categories": {
+    "bad_debt_adjustment": {
+      "rows": 6,
+      "value": -147614.08,
+      "rows_without_customer": 6
+    },
+    "non_merchandise": {
+      "rows": 5805,
+      "value": 76114.68,
+      "rows_without_customer": 2153
+    },
+    "return": {
+      "rows": 17974,
+      "value": -719692.94,
+      "rows_without_customer": 332
+    },
+    "stock_adjustment": {
+      "rows": 3393,
+      "value": 0.0,
+      "rows_without_customer": 3393
+    },
+    "zero_price": {
+      "rows": 2582,
+      "value": 0.0,
+      "rows_without_customer": 2521
+    },
+    "sale": {
+      "rows": 1015088,
+      "value": 19700954.46,
+      "rows_without_customer": 226882
+    },
+    "other": {
+      "rows": 0,
+      "value": 0.0,
+      "rows_without_customer": 0
+    }
+  },
+  "category_descriptions": {
+    "bad_debt_adjustment": "Invoice prefixed 'A' (accounting adjustment, not a sale)",
+    "non_merchandise": "Postage, fees, manual entries, vouchers, test items",
+    "return": "Invoice prefixed 'C' with negative quantity (cancellation / credit note)",
+    "stock_adjustment": "Non-'C' line with negative quantity (stock write-off, no price)",
+    "zero_price": "Positive quantity but price <= 0 (free / unpriced lines)",
+    "sale": "Merchandise sale: non-'C' invoice, quantity > 0, price > 0",
+    "other": "Anything not covered above (expected to be empty)"
+  },
+  "revenue": {
+    "gross_sales": 19700954.46,
+    "returns": 719692.94,
+    "net_revenue": 18981261.52,
+    "return_rate_pct_of_gross": 3.65,
+    "gross_sales_without_customer": 2576013.46,
+    "share_gross_without_customer_pct": 13.08
+  },
+  "exact_repeat_rows": {
+    "rows": 11812,
+    "of_which_sales": 11731,
+    "sale_value": 57092.82,
+    "sale_value_pct_of_gross": 0.29,
+    "decision": "Retained and flagged. No line-number field exists, so identical lines cannot be proven to be system duplicates rather than repeated scans of the same item."
+  },
+  "integrity": {
+    "invoices_with_multiple_customers": 0,
+    "invoices_with_multiple_countries": 0,
+    "invoices_with_multiple_timestamps": 83,
+    "customers_with_multiple_countries": 13,
+    "max_quantity": 80995,
+    "min_quantity": -80995,
+    "max_unit_price": 38970.0,
+    "negative_price_rows": 5
+  }
+}
