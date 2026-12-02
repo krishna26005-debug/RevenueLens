@@ -63,6 +63,6 @@ re-render 0.05–0.28 s. Process RSS after rendering every page: 332 MB.
 ## 8. Not verified / remaining
 
 - GitHub Actions CI **passed** on the first push to GitHub (https://github.com/krishna26005-debug/RevenueLens/actions/runs/46950822997).
-- **No public deployment** — requires the owner's GitHub + Streamlit Community Cloud login. Steps in
-  `docs/DEPLOYMENT.md`.
+- **Public deployment verified** at https://revenuelens-krishna.streamlit.app: all 8 pages rendered in headless Chromium with the expected figures (e.g. £18.98M net revenue, PR-AUC 0.743, 18/18 checks), no error boxes, and the live replay ingested 90 events.
+
 - Mobile layout and non-Chromium browsers not checked.

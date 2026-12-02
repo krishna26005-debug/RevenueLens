@@ -4,7 +4,7 @@
 decisions: KPIs, cohorts, RFM segments, a validated inactivity model, and a campaign planner.**
 
 > **Author:** Krishna Singh · **Source:** https://github.com/krishna26005-debug/RevenueLens
-> **Live demo:** not yet published — the app is deployment-ready (see [Deployment](#deployment)).
+> **Live demo:** **https://revenuelens-krishna.streamlit.app** (Streamlit Community Cloud)
 > Data is **historical** (UCI Online Retail II, Dec 2009 – Dec 2011); nothing on the site is live business data.
 
 ![Executive overview](docs/screenshots/overview.png)
@@ -184,7 +184,7 @@ docker run --rm -p 8501:8501 revenuelens
 
 ## Deployment
 
-Deployment-ready for Streamlit Community Cloud (entry point `app/app.py`, Python 3.11, no secrets).
+Deployed on Streamlit Community Cloud at https://revenuelens-krishna.streamlit.app (entry point `app/app.py`, Python 3.11, no secrets).
 Step-by-step guide, verification checklist and troubleshooting: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
 
 ## Limitations

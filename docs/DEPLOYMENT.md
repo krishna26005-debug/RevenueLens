@@ -1,8 +1,8 @@
 # Deployment
 
-**Current status:** deployment-ready, **not publicly deployed**. Publishing needs the owner's GitHub and
-Streamlit Community Cloud accounts (no credentials were available to the build process). Follow the steps
-below; they take about 10 minutes.
+**Current status:** **deployed** at https://revenuelens-krishna.streamlit.app (Streamlit Community Cloud, Python 3.11) and verified on all 8 pages.
+The steps below document how it was published and how to redeploy. They take about 10 minutes.
+
 
 ## What gets deployed
 
